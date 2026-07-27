@@ -1,0 +1,8 @@
+{
+  "$schema": "https://unpkg.com/wrangler@latest/config-schema.json",
+  "name": "pawledger-site",
+  "compatibility_date": "2026-07-27",
+  "assets": {
+    "directory": "./"
+  }
+}
